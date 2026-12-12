@@ -1,0 +1,2 @@
+# Sparkle signs the exact bytes of the feed.
+appcast.xml -text

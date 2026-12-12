@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Syncnext Desktop</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sat, 12 Dec 2026 17:34:26 +0800</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/qoli/syncnext-api/releases/download/desktop-1/SyncnextDesktop-1.zip" length="10519255" type="application/octet-stream" sparkle:edSignature="hx6TPNDt0XJ86vLBBXxOk58OFrJw+LDUTPMx9N4XYeQLhrcwLAbf0leQolPWhwCWan9ICPG0QKM+yGZ5R51XAA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: T79VovyxB/TM0YJ0nZRuNuq6YgVB8aFSRJ1cTxyn5bktok9n4Kv8vz4icTK3TvA+w2yjXIfHG4eNpCHy6+KUBQ==
+length: 1052
+-->
