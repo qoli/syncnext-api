@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Syncnext Desktop</title>
         <item>
-            <title>1.0.3</title>
-            <pubDate>Sat, 19 Dec 2026 20:32:39 +0800</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <title>1.0.4</title>
+            <pubDate>Sun, 20 Dec 2026 00:26:49 +0800</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/qoli/syncnext-api/releases/download/desktop-4/SyncnextDesktop-4.zip" length="13467904" type="application/octet-stream" sparkle:edSignature="2zVNff24TSVmTsuugpc73qXQ2H0qqoCQbElOUsoQm03+6bsie+vR8jj3lwuz9mSbWCJFXw5d409PL0stbgj3Bg=="></enclosure>
+            <enclosure url="https://github.com/qoli/syncnext-api/releases/download/desktop-5/SyncnextDesktop-5.zip" length="13471639" type="application/octet-stream" sparkle:edSignature="C5NKklmRTgILZ5S6MmTlyHcEij6P6izvkv8mId+KmtPV80d0ahadNk6NyZoX5XJkwyznNWua9ygHwL6B1rXbDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uuZ4rzaYo9AAo+NJ7CxDtidbTm0R2NVpLdMCFzNErQlNi8NJXQTTMEmTWIvh/pvxmzRsYfi1RZiXLF0Ju8GvDQ==
+edSignature: f+AjlWk0jxjuhCMkdX02xT7SnX9eJqExLSoBw4YYhTVzsNA09DsuuhsY9Bd5Gm8HkhYKXJ8sjP/gfzbnHiwUCw==
 length: 1056
 -->
